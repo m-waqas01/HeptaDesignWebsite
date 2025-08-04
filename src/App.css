@@ -36,3 +36,14 @@
     transform: rotate(360deg);
   }
 }
+.rotate-left {
+  transform: perspective(1000px) rotateY(25deg) scale(0.9);
+}
+
+.rotate-right {
+  transform: perspective(1000px) rotateY(-25deg) scale(0.9);
+}
+.carousel-track {
+  display: flex;
+  transition: transform 0.7s ease-in-out; /* Smooth slide */
+}
